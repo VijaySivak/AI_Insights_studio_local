@@ -1,0 +1,6 @@
+option_code,option_name,mgmt_fee_bps,peer_fee_bps,1y,3y,5y,srri_band,drawdown_band
+BAL001,Balanced Growth,75,82,0.0687,0.0623,0.0591,4,Medium
+BAL002,Balanced Index,45,82,0.0712,0.0645,0.0608,4,Medium
+GRW001,High Growth,95,105,0.0823,0.0756,0.0698,5,High
+GRW002,Growth Plus,88,105,0.0798,0.0734,0.0681,5,High
+CON001,Conservative,52,58,0.0445,0.0412,0.0398,3,Low

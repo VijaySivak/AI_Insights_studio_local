@@ -1,0 +1,114 @@
+// Prisma schema for Advisor Insight Studio
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Member {
+  id                  String        @id @default(uuid())
+  member_id           String        @unique
+  given_name          String
+  family_name         String
+  dob                 String
+  postcode            String
+  salary_aud          Float
+  risk_profile        String
+  preservation_age    Int
+  retirement_age_goal Int
+  current_option_code String
+  holdings            Holding[]
+  transactions        Transaction[]
+  drafts              Draft[]
+  logs                AuditLog[]
+  createdAt           DateTime      @default(now())
+  updatedAt           DateTime      @updatedAt
+}
+
+model Holding {
+  id        String   @id @default(uuid())
+  member_id String
+  member    Member   @relation(fields: [member_id], references: [member_id])
+  option_code String
+  units     Float
+  nav_aud   Float
+  as_of_date String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([member_id])
+}
+
+model Transaction {
+  id        String   @id @default(uuid())
+  member_id String
+  member    Member   @relation(fields: [member_id], references: [member_id])
+  tx_date   String
+  tx_type   String
+  amount_aud Float
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([member_id])
+}
+
+model PerformanceAU {
+  id              String   @id @default(uuid())
+  option_code     String   @unique
+  option_name     String
+  mgmt_fee_bps    Int
+  peer_fee_bps    Int
+  return_1y       Float
+  return_3y       Float
+  return_5y       Float
+  srri_band       String
+  drawdown_band   String
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model DocChunk {
+  id        String   @id @default(uuid())
+  doc_id    String
+  title     String
+  chunk_idx Int
+  text      String
+  tags      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([doc_id])
+  @@index([tags])
+}
+
+model Draft {
+  id              String   @id @default(uuid())
+  member_id       String
+  member          Member   @relation(fields: [member_id], references: [member_id])
+  draft_text      String
+  disclaimer      String
+  selected_insights String
+  approved        Boolean  @default(false)
+  approved_at     DateTime?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([member_id])
+}
+
+model AuditLog {
+  id        String   @id @default(uuid())
+  member_id String?
+  member    Member?  @relation(fields: [member_id], references: [member_id])
+  action    String
+  status    String
+  metadata  String?
+  createdAt DateTime @default(now())
+
+  @@index([member_id])
+  @@index([action])
+}

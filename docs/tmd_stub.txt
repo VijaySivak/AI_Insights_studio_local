@@ -1,0 +1,50 @@
+TARGET MARKET DETERMINATION (TMD) - STUB FOR DEMO
+
+Purpose
+This Target Market Determination describes the class of consumers for whom our superannuation products are suitable, based on their likely objectives, financial situation, and needs.
+
+Conservative Option - Target Market
+Likely to be appropriate for members who:
+- Are seeking capital preservation with modest growth
+- Have a low tolerance for investment risk and volatility
+- Are approaching retirement (within 5-10 years)
+- Prefer stable, predictable returns over higher growth potential
+- Have shorter investment timeframes
+
+Balanced Option - Target Market
+Likely to be appropriate for members who:
+- Are seeking moderate capital growth with balanced risk
+- Have a medium tolerance for investment risk and volatility
+- Have 10-20 years until retirement
+- Want a diversified portfolio balancing growth and defensive assets
+- Are comfortable with moderate short-term fluctuations
+
+Growth Option - Target Market
+Likely to be appropriate for members who:
+- Are seeking higher capital growth over the long term
+- Have a high tolerance for investment risk and volatility
+- Have 20+ years until retirement
+- Can withstand significant short-term market fluctuations
+- Prioritize long-term wealth accumulation over short-term stability
+
+Distribution Conditions
+These products are distributed through:
+- Direct member applications
+- Employer-sponsored arrangements
+- Financial adviser recommendations
+- Default fund allocations
+
+Review Triggers
+This TMD will be reviewed:
+- At least annually
+- Following material changes to product features or fees
+- If distribution outcomes suggest the product is reaching consumers outside the target market
+- In response to significant adverse member outcomes
+
+Member Engagement
+Members are encouraged to:
+- Review their investment options annually
+- Consider their changing circumstances and risk tolerance
+- Seek financial advice when making significant decisions
+- Ensure their super contributions are adequate for retirement goals
+- Monitor their account balance and investment performance regularly
